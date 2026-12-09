@@ -1,0 +1,136 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false,
+      "link": ""
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true,
+      "link": ""
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false,
+      "link": "https://example.com/exam-routine"
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সবশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true,
+      "link": ""
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজির ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true,
+      "link": "https://example.com/recording/eng"
+    },
+    {
+      "id": "n_006",
+      "category": "fees",
+      "title_en": "Semester fee deadline",
+      "title_bn": "সেমিস্টার ফির শেষ সময়",
+      "body_en": "Last date for submitting semester fees without late fine is Friday.",
+      "body_bn": "বিলম্ব জরিমানা ছাড়া সেমিস্টার ফি জমা দেওয়ার শেষ তারিখ আগামী শুক্রবার।",
+      "published_at": "08:15:00",
+      "is_read": false,
+      "link": ""
+    },
+    {
+      "id": "n_007",
+      "category": "events",
+      "title_en": "Annual Sports Day Registration",
+      "title_bn": "বার্ষিক ক্রীড়া প্রতিযোগিতার রেজিস্ট্রেশন",
+      "body_en": "Register online for the 100m sprint and football tournament by Wednesday.",
+      "body_bn": "বুধবারের মধ্যে ১০০ মিটার দৌড় ও ফুটবল টুর্নামেন্টের জন্য অনলাইনে রেজিস্ট্রেশন করুন।",
+      "published_at": "10:30:00",
+      "is_read": false,
+      "link": "https://example.com/sports-reg"
+    },
+    {
+      "id": "n_008",
+      "category": "exams",
+      "title_en": "Midterm seat plan published",
+      "title_bn": "মিডটার্ম পরীক্ষার সিট প্ল্যান প্রকাশিত হয়েছে",
+      "body_en": "Check the notice board or student portal for your assigned exam hall.",
+      "body_bn": "আপনার নির্ধারিত পরীক্ষার হলের জন্য নোটিশ বোর্ড বা স্টুডেন্ট পোর্টাল চেক করুন।",
+      "published_at": "12:00:00",
+      "is_read": true,
+      "link": ""
+    },
+    {
+      "id": "n_009",
+      "category": "general",
+      "title_en": "Library timings during Ramadan",
+      "title_bn": "রমজানে লাইব্রেরির সময়সূচি",
+      "body_en": "Library will remain open from 9 AM to 4 PM during Ramadan.",
+      "body_bn": "রমজানে লাইব্রেরি সকাল ৯টা থেকে বিকাল ৪টা পর্যন্ত খোলা থাকবে।",
+      "published_at": "14:20:00",
+      "is_read": false,
+      "link": ""
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Guest Lecture on AI",
+      "title_bn": "এআই বিষয়ক বিশেষ লেকচার",
+      "body_en": "Join the guest seminar on Artificial Intelligence in Auditorium 2 at 3 PM.",
+      "body_bn": "দুপুর ৩টায় অডিটোরিয়াম ২-এ কৃত্রিম বুদ্ধিমত্তা বিষয়ক সেমিনারে যোগ দিন।",
+      "published_at": "15:10:00",
+      "is_read": false,
+      "link": ""
+    },
+    {
+      "id": "n_011",
+      "category": "fees",
+      "title_en": "Scholarship disbursement",
+      "title_bn": "বৃত্তিের অর্থ প্রদান",
+      "body_en": "Merit scholarship funds have been credited to student bank accounts.",
+      "body_bn": "মেধাবী শিক্ষার্থীদের ব্যাংক অ্যাকাউন্টে বৃত্তির অর্থ জমা হয়েছে।",
+      "published_at": "16:45:00",
+      "is_read": true,
+      "link": ""
+    },
+    {
+      "id": "n_012",
+      "category": "events",
+      "title_en": "Cultural Club Auditions",
+      "title_bn": "কালচারাল ক্লাবের অডিশন",
+      "body_en": "Auditions for drama and music club will be held in Room 402.",
+      "body_bn": "ড্রামা ও মিউজিক ক্লাবের অডিশন রুম ৪০২-এ অনুষ্ঠিত হবে।",
+      "published_at": "18:00:00",
+      "is_read": false,
+      "link": ""
+    }
+  ]
+}
